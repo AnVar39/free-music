@@ -44,6 +44,7 @@ jobs:
         with:
           name: free-music-apk
           path: free-music.apk
+          retention-days: 1
 
       - name: Публикация в Releases
         uses: softprops/action-gh-release@v2
